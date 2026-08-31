@@ -22,3 +22,15 @@
     color: #c9d6cd;
     margin-top: 8px;
 }
+
+.splash-button {
+    margin-top: 32px;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 24px;
+    background-color: #ffffff;
+    color: #12321f;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
