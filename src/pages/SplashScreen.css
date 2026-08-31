@@ -1,0 +1,24 @@
+.splash{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #12321f;
+    color: #ffffff;
+    text-align: center;
+}
+
+.splash h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin: 0;
+    color: #ffffff;
+}
+
+.splash p {
+    font-size: 1rem;
+    line-height: 1.4;
+    color: #c9d6cd;
+    margin-top: 8px;
+}
