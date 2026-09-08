@@ -1,5 +1,5 @@
 const produtos = [
-    { id: 1, nome: "Iorgute Natural", 
+    { id: 1, nome: "Iogurte Natural", 
     validade: "10/09/2026", diasRestantes: 2},
     {id: 2, nome: "Leite Integral",
     validade: "11/09/2026", diasRestantes: 3 },

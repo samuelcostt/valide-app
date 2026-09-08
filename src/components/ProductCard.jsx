@@ -1,3 +1,5 @@
+import './ProductCard.css'
+
 function ProductCard({ nome, validade, diasRestantes }) {
     return (
        <div className="product-card">
