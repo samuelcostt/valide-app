@@ -5,6 +5,9 @@ const produtos = [
     validade: "11/09/2026", diasRestantes: 3 },
     {id: 3, nome: "Queijo Mussarela",
     validade: "12/09/2026", diasRestantes: 5},
+    {id: 4, nome: "Presunto Fatiado", 
+    validade: "05/09/2026", diasRestantes: -1
+    },
 
 ]
 
